@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "New York City",
+    "population": 8335897,
+    "lat": 40.7128,
+    "lng": -74.0060
+  },
+  {
+    "id": 2,
+    "name": "Los Angeles",
+    "population": 3822238,
+    "lat": 34.0522,
+    "lng": -118.2437
+  },
+  {
+    "id": 3,
+    "name": "Chicago",
+    "population": 2665039,
+    "lat": 41.8781,
+    "lng": -87.6298
+  },
+  {
+    "id": 4,
+    "name": "Houston",
+    "population": 2302878,
+    "lat": 29.7604,
+    "lng": -95.3698
+  },
+  {
+    "id": 5,
+    "name": "Phoenix",
+    "population": 1644409,
+    "lat": 33.4484,
+    "lng": -112.0740
+  },
+  {
+    "id": 6,
+    "name": "Philadelphia",
+    "population": 1567258,
+    "lat": 39.9526,
+    "lng": -75.1652
+  },
+  {
+    "id": 7,
+    "name": "San Antonio",
+    "population": 1472909,
+    "lat": 29.4241,
+    "lng": -98.4936
+  },
+  {
+    "id": 8,
+    "name": "San Diego",
+    "population": 1381162,
+    "lat": 32.7157,
+    "lng": -117.1611
+  },
+  {
+    "id": 9,
+    "name": "Dallas",
+    "population": 1304379,
+    "lat": 32.7767,
+    "lng": -96.7970
+  },
+  {
+    "id": 10,
+    "name": "San Jose",
+    "population": 1013240,
+    "lat": 37.3382,
+    "lng": -121.8863
+  }
+]

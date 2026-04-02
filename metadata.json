@@ -1,0 +1,5 @@
+{
+  "name": "GeoDash MVP (US Focus)",
+  "description": "A lightweight geospatial dashboard MVP focused on major US cities, featuring a Leaflet-based map visualization with a decoupled data layer for scalability.",
+  "requestFramePermissions": ["geolocation"]
+}
